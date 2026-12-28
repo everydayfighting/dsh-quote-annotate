@@ -123,4 +123,4 @@ Key fixes that make this work on DSH 0.2.1-rc.2 (each verified in a live browser
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE License) — see [LICENSE](LICENSE).
